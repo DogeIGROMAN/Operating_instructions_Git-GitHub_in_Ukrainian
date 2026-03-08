@@ -1,0 +1,26 @@
+Більше команд і інформації на цьому сайті: https://www.markdownguide.org/cheat-sheet/
+Заголовок:
+# H1 - найбільший
+## H2
+### H3
+Жирний шрифт: **bold text**
+Курсив: *italicized text*
+Блокова цитата:	> blockquote
+Упорядкований список:
+1. First item
+2. Second item
+3. Third item
+Невпорядкований список:
+- First item
+- Second item
+- Third item
+Код:	`code`
+Горизонтальна лінія:	---
+Посилання:	[title](https://www.example.com)
+Зображення:	![alt text](image.jpg)
+
+
+
+
+
+
